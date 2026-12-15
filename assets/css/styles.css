@@ -133,3 +133,49 @@ body.dark-theme .footer {
     background: var(--bg);
   }
 }
+
+
+/* FIX: HOMEPAGE VISION PANEL CONTRAST */
+.panel {
+  background: #eee9e0;
+  color: #171717;
+}
+
+.panel h2 {
+  color: #171717;
+}
+
+.panel .eyebrow {
+  color: #756957;
+}
+
+.panel p {
+  color: #514d47;
+}
+
+.panel .button {
+  color: #171717;
+  border-color: #88765e;
+}
+
+body.dark-theme .panel {
+  background: #171717;
+  color: #f2eee7;
+}
+
+body.dark-theme .panel h2 {
+  color: #f2eee7;
+}
+
+body.dark-theme .panel .eyebrow {
+  color: #c4b49a;
+}
+
+body.dark-theme .panel p {
+  color: #d1cbc3;
+}
+
+body.dark-theme .panel .button {
+  color: #f2eee7;
+  border-color: #c4b49a;
+}
